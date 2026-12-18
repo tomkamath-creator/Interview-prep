@@ -1,0 +1,9 @@
+{
+  "name": "DevPrep Hub — C# .NET & C++ Study",
+  "short_name": "DevPrep",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#4f46e5",
+  "description": "Mobile-first DSA, C#/.NET, C++, JS/TS/React & Questpond interview preparation platform."
+}
